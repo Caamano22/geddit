@@ -23,6 +23,12 @@ export default function BlogIndex() {
             key={post.slug}
             className="rounded-2xl border border-line bg-card p-6"
           >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={`/blog/${post.slug}.jpg`}
+              alt=""
+              className="mb-4 w-full rounded-xl"
+            />
             <p className="text-sm text-muted">
               {post.published}
               {post.pending ? " · Scheduled" : ""}

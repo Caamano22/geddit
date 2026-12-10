@@ -77,6 +77,12 @@ export default async function PostPage({
         {post.title.replace(/ \| Geddit$/, "")}
       </h1>
       <p className="mt-2 text-sm text-muted">Published {post.published}</p>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={`/blog/${post.slug}.jpg`}
+        alt=""
+        className="mt-6 w-full rounded-2xl border border-line"
+      />
       <div>
         {post.blocks.map((block, i) => (
           <RenderBlock key={i} block={block} />
