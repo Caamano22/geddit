@@ -17,12 +17,14 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-cream/95 backdrop-blur">
       <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
-        <Link
-          href="/"
-          aria-label="Geddit — home"
-          className="font-display text-2xl font-bold tracking-tight text-terra-dark"
-        >
-          Geddit
+        <Link href="/" aria-label="Geddit — home" className="shrink-0">
+          <img
+            src="/geddit-logo.svg"
+            alt="Geddit"
+            width={126}
+            height={36}
+            className="h-9 w-auto"
+          />
         </Link>
         <nav aria-label="Sections" className="flex flex-wrap items-center gap-1">
           {NAV.map((item) => (
