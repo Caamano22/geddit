@@ -1,0 +1,47 @@
+import Link from "next/link";
+
+export const APP_URL = "https://app.geddit.ca";
+
+const NAV = [
+  { href: "/home-property", label: "Home & Property" },
+  { href: "/auto", label: "Auto" },
+  { href: "/consumer", label: "Consumer" },
+  { href: "/work", label: "Work" },
+  { href: "/renting", label: "Renting" },
+  { href: "/blog", label: "Blog" },
+  { href: "/videos", label: "Videos" },
+  { href: "/about-geddit", label: "About" },
+];
+
+export function Header() {
+  return (
+    <header className="sticky top-0 z-40 border-b border-line bg-cream/95 backdrop-blur">
+      <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
+        <Link
+          href="/"
+          aria-label="Geddit — home"
+          className="font-display text-2xl font-bold tracking-tight text-terra-dark"
+        >
+          Geddit
+        </Link>
+        <nav aria-label="Sections" className="flex flex-wrap items-center gap-1">
+          {NAV.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="rounded-full px-3 py-2 text-sm font-semibold text-ink/80 hover:bg-terra-soft hover:text-terra-dark"
+            >
+              {item.label}
+            </Link>
+          ))}
+          <a
+            href={APP_URL}
+            className="ml-1 rounded-full bg-terra px-4 py-2 text-sm font-semibold text-white hover:bg-terra-dark"
+          >
+            Start My Problem
+          </a>
+        </nav>
+      </div>
+    </header>
+  );
+}
