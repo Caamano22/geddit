@@ -90,23 +90,27 @@ const PREVENTION = [
 
 export default function Home() {
   return (
-    <div className="mx-auto max-w-5xl px-4 sm:px-6">
-      <section className="pb-6 pt-12 text-center sm:pt-16">
-        <h1 className="font-display text-4xl font-bold tracking-tight text-terra-dark sm:text-5xl">
-          Got a problem? Get a plan.
-        </h1>
-        <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-ink/90">
-          Not sure what to do next? Geddit offers practical problem-solving
-          guides to help you understand your situation, explore your options,
-          and move forward with confidence. Get started for free, or choose a
-          personalized action plan for just $15 CAD.
-        </p>
-        <div className="mt-7">
-          <StartButton label="Tell Geddit what's happening" />
+    <div>
+      <section className="bg-navy">
+        <div className="mx-auto max-w-5xl px-4 pb-14 pt-14 text-center sm:px-6 sm:pt-20">
+          <h1 className="font-display text-4xl font-extrabold uppercase tracking-tight text-white sm:text-6xl">
+            Got a problem? Get a plan.
+          </h1>
+          <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-white/85">
+            Not sure what to do next? Geddit offers practical problem-solving
+            guides to help you understand your situation, explore your options,
+            and move forward with confidence. Get started for free, or choose a
+            personalized action plan for just $15 CAD.
+          </p>
+          <div className="mt-7">
+            <StartButton label="Tell Geddit what's happening" />
+          </div>
         </div>
       </section>
 
-      <section className="mt-8 rounded-2xl border border-line bg-card p-6 sm:p-8">
+      <div className="mx-auto max-w-5xl px-4 sm:px-6">
+
+      <section className="mt-8 rounded-2xl border border-line bg-terra-soft p-6 sm:p-8">
         <h2 className="font-display text-2xl font-bold text-terra-dark">
           What&apos;s going on?
         </h2>
@@ -280,17 +284,17 @@ export default function Home() {
               Start free
             </a>
           </div>
-          <div className="rounded-2xl border-2 border-terra bg-card p-6">
-            <h3 className="font-display text-lg font-bold text-terra-dark">
+          <div className="rounded-2xl bg-navy p-6">
+            <h3 className="font-display text-lg font-bold text-white">
               Quick Plan — CAD $15 one-time
             </h3>
-            <p className="mt-2 text-sm leading-relaxed text-muted">
+            <p className="mt-2 text-sm leading-relaxed text-white/75">
               A practical action plan with clear next steps, useful resources,
               an editable message and a downloadable checklist.
             </p>
             <a
               href={APP_URL}
-              className="mt-4 inline-block font-semibold text-terra-dark underline underline-offset-2"
+              className="mt-4 inline-block font-semibold text-white underline underline-offset-2"
             >
               Get the Quick Plan
             </a>
@@ -307,6 +311,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      </div>
     </div>
   );
 }

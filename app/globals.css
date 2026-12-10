@@ -1,23 +1,26 @@
 @import "tailwindcss";
 
 @theme {
-  /* Geddit — warm cream and terracotta, Caamo Labs house palette. */
-  --color-cream: #faf3e7;
-  --color-cream-deep: #f5e6d3;
-  --color-terra: #b8634f;
-  --color-terra-dark: #a05238;
-  --color-terra-soft: #f7e8dd;
-  --color-ink: #37302a;
-  --color-muted: #7c7163;
-  --color-line: #ebdcc4;
-  --color-card: #fffdf8;
-  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, -apple-system,
+  /* Geddit — original Wix scheme: navy, teal and off-white (values matched
+     to the live geddit.ca on Dec 9, 2026). */
+  --color-cream: #faf9f6;
+  --color-cream-deep: #eaf0f5;
+  --color-navy: #1e2f4f;
+  --color-terra: #2e9e8f;
+  --color-terra-dark: #1e2f4f;
+  --color-terra-soft: #eaf0f5;
+  --color-ink: #1a202c;
+  --color-muted: #5a6b7f;
+  --color-line: #d7e0ea;
+  --color-card: #ffffff;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system,
     "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
 body {
-  background: var(--color-cream);
+  background: #faf9f6;
   color: var(--color-ink);
   font-family: var(--font-sans);
 }

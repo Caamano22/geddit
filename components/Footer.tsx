@@ -31,54 +31,54 @@ const SIBLINGS = [
 
 export function Footer() {
   return (
-    <footer className="mt-16 border-t border-line bg-cream-deep/60">
+    <footer className="mt-16 bg-navy">
       <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
-        <div className="border-b border-line pb-8">
-          <p className="text-xs font-semibold uppercase tracking-wider text-muted">
+        <div className="border-b border-white/15 pb-8">
+          <p className="text-xs font-semibold uppercase tracking-wider text-white/60">
             More from Caamo Labs
           </p>
           <ul className="mt-4 grid gap-4 sm:grid-cols-2">
             {SIBLINGS.map((s) => (
               <li key={s.name}>
                 <a
-                  className="font-semibold text-terra-dark underline underline-offset-2 hover:text-ink"
+                  className="font-semibold text-white underline underline-offset-2 hover:text-white/80"
                   href={s.url}
                   target="_blank"
                   rel="noreferrer"
                 >
                   {s.name}
                 </a>
-                <span className="block text-sm text-muted">{s.blurb}</span>
+                <span className="block text-sm text-white/70">{s.blurb}</span>
               </li>
             ))}
           </ul>
         </div>
         <nav
           aria-label="Site"
-          className="flex flex-wrap gap-x-5 gap-y-2 pt-6 text-sm font-semibold text-ink/80"
+          className="flex flex-wrap gap-x-5 gap-y-2 pt-6 text-sm font-semibold text-white/85"
         >
-          <Link href="/blog" className="hover:text-terra-dark">
+          <Link href="/blog" className="hover:text-white">
             Blog
           </Link>
-          <Link href="/videos" className="hover:text-terra-dark">
+          <Link href="/videos" className="hover:text-white">
             Videos
           </Link>
-          <Link href="/about-geddit" className="hover:text-terra-dark">
+          <Link href="/about-geddit" className="hover:text-white">
             About Geddit
           </Link>
-          <Link href="/terms-of-use" className="hover:text-terra-dark">
+          <Link href="/terms-of-use" className="hover:text-white">
             Terms of Use
           </Link>
-          <Link href="/disclaimer" className="hover:text-terra-dark">
+          <Link href="/disclaimer" className="hover:text-white">
             Disclaimer
           </Link>
         </nav>
-        <p className="mt-6 text-sm text-muted">
+        <p className="mt-6 text-sm text-white/70">
           Geddit provides general information and practical tools. It does not
           provide legal, financial or other professional advice.
         </p>
-        <p className="mt-3 text-sm text-muted">Geddit is a Caamo Labs project.</p>
-        <p className="mt-1 text-sm text-muted">© 2026 geddit.ca</p>
+        <p className="mt-3 text-sm text-white/70">Geddit is a Caamo Labs project.</p>
+        <p className="mt-1 text-sm text-white/70">© 2026 geddit.ca</p>
       </div>
     </footer>
   );

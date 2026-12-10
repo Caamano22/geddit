@@ -36,7 +36,7 @@ export function Header() {
           ))}
           <a
             href={APP_URL}
-            className="ml-1 rounded-full bg-terra px-4 py-2 text-sm font-semibold text-white hover:bg-terra-dark"
+            className="ml-1 rounded-full border-2 border-terra px-4 py-2 text-sm font-semibold uppercase tracking-wide text-terra hover:bg-terra hover:text-white"
           >
             Start My Problem
           </a>
