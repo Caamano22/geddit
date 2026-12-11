@@ -10,6 +10,17 @@ export const metadata: Metadata = {
 
 const VIDEOS = [
   {
+    slug: "dealer-undisclosed-accident-bc",
+    title: "The dealer hid the car's accident history",
+    description:
+      "The dealer didn't tell you the car had been in an accident. Check the paperwork first. In BC, licensed dealers must disclose cumulative damage costing more than $2,000 to repair. Get the history report and an independent inspection, then write to the dealer. If that fails, complain to the Vehicle Sales Authority of BC (VSA). The compensation fund is a last resort, not a general refund.",
+    duration: "0:40",
+    src: "/videos/dealer-undisclosed-accident-bc.mp4",
+    poster: "/videos/dealer-undisclosed-accident-bc-poster.jpg",
+    ctaHref: "/dealer-undisclosed-accident-bc",
+    ctaLabel: "Read the dealer accident guide",
+  },
+  {
     slug: "icbc-says-im-at-fault",
     title: "ICBC says you share the blame",
     description:

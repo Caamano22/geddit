@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { StartButton } from "@/components/Pages";
+import { VideoPlayer } from "@/components/VideoPlayer";
 
 export const metadata: Metadata = {
   title: "Dealer Didn't Tell Me the Car Had Been in an Accident in BC | Geddit",
@@ -56,6 +57,31 @@ export default function Page() {
           it.
         </p>
       </section>
+
+      <div className="mt-8 rounded-2xl border border-line bg-card p-5 sm:p-6">
+        <h2 className="font-display text-2xl font-bold tracking-tight text-terra-dark">
+          Watch: The dealer hid the car&apos;s accident history
+        </h2>
+        <div className="mx-auto mt-5 w-full max-w-[300px]">
+          <VideoPlayer
+            src="/videos/dealer-undisclosed-accident-bc.mp4"
+            poster="/videos/dealer-undisclosed-accident-bc-poster.jpg"
+            label="Video: Dealer didn't tell you the car had been in an accident"
+          />
+        </div>
+        <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+          Check the paperwork first. Licensed BC dealers must disclose
+          cumulative damage costing more than $2,000 to repair.
+        </p>
+        <p className="mt-2 text-sm">
+          <Link
+            href="/videos"
+            className="font-semibold text-terra-dark underline underline-offset-2"
+          >
+            See all videos →
+          </Link>
+        </p>
+      </div>
 
       <section className="mt-8">
         <h2 className="font-display text-2xl font-bold text-terra-dark">
