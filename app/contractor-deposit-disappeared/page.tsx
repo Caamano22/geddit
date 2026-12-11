@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { StartButton } from "@/components/Pages";
+import { VideoPlayer } from "@/components/VideoPlayer";
 
 export const metadata: Metadata = {
   title: "Contractor Took My Deposit and Disappeared in BC | Geddit",
@@ -29,6 +30,31 @@ export default function Page() {
         holdback to argue over yet. The job now is getting the money back,
         and doing it in an order that keeps your options open.
       </p>
+
+      <div className="mt-8 rounded-2xl border border-line bg-card p-5 sm:p-6">
+        <h2 className="font-display text-2xl font-bold tracking-tight text-terra-dark">
+          Watch: Your contractor took the deposit and disappeared
+        </h2>
+        <div className="mx-auto mt-5 w-full max-w-[300px]">
+          <VideoPlayer
+            src="/videos/contractor-deposit-disappeared.mp4"
+            poster="/videos/contractor-deposit-disappeared-poster.jpg"
+            label="Video: Contractor took your deposit and disappeared in BC"
+          />
+        </div>
+        <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+          Do not send more money. Freeze the record, send one written demand
+          with a refund deadline, and know where a money claim goes in BC.
+        </p>
+        <p className="mt-2 text-sm">
+          <Link
+            href="/videos"
+            className="font-semibold text-terra-dark underline underline-offset-2"
+          >
+            See all videos →
+          </Link>
+        </p>
+      </div>
 
       <section className="mt-8">
         <h2 className="font-display text-2xl font-bold text-terra-dark">

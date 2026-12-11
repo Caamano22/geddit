@@ -1,11 +1,26 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { VideoPlayer } from "@/components/VideoPlayer";
 
 export const metadata: Metadata = {
   title: "Geddit Videos — Situation Shorts | Geddit",
   description:
     "Short Geddit videos that walk through everyday problems in BC — what to check, what to gather, and what to do next.",
 };
+
+const VIDEOS = [
+  {
+    slug: "contractor-deposit-disappeared",
+    title: "Your contractor took the deposit and disappeared",
+    description:
+      "You paid a BC contractor, no work started, and now nobody answers. Do not send more money. Freeze the record — the contract, payment proof, messages and photos showing no work done — then send one written demand with a refund deadline, and complain to Consumer Protection BC if needed. For the money itself, the Civil Resolution Tribunal takes most claims up to $5,000 and Small Claims up to $35,000, and most civil claims in BC must be started within two years of discovery.",
+    duration: "0:40",
+    src: "/videos/contractor-deposit-disappeared.mp4",
+    poster: "/videos/contractor-deposit-disappeared-poster.jpg",
+    ctaHref: "/contractor-deposit-disappeared",
+    ctaLabel: "Read the contractor deposit guide",
+  },
+];
 
 export default function VideosPage() {
   return (
@@ -14,38 +29,67 @@ export default function VideosPage() {
         Geddit situation videos
       </h1>
       <p className="mt-4 leading-relaxed text-ink/90">
-        Short videos are on the way: quick walk-throughs of everyday problems
-        in BC — a landlord&apos;s notice, a contractor who walked off, a deposit
-        that never came back — and the first steps that help in each one. Each
-        video will also live on the page it belongs to, next to the checklist
-        or guide it explains.
+        Quick walk-throughs of everyday problems in BC — a contractor who
+        walked off, a deposit that never came back — and the first steps that
+        help in each one. Each video also lives on the page it belongs to,
+        next to the checklist or guide it explains.
       </p>
-      <div className="mt-8 rounded-2xl border border-dashed border-line bg-card p-8 text-center">
-        <p className="font-display text-xl font-bold text-terra-dark">
-          Videos are coming
-        </p>
-        <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-muted">
-          The first Geddit situation Shorts are in production. When they&apos;re
-          published, they&apos;ll appear here — no placeholders, just the real
-          videos.
-        </p>
-        <p className="mt-4 text-sm">
-          <a
-            href="https://www.youtube.com/@CaamoLabs"
-            target="_blank"
-            rel="noreferrer"
-            className="font-semibold text-terra-dark underline underline-offset-2"
+      <div className="mt-8 grid gap-4">
+        {VIDEOS.map((v) => (
+          <article
+            key={v.slug}
+            className="rounded-2xl border border-line bg-card p-5 sm:p-6"
           >
-            Watch the Caamo Labs channel on YouTube
-          </a>
-        </p>
+            <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
+              <div className="mx-auto w-full max-w-[260px] shrink-0 sm:mx-0">
+                <VideoPlayer
+                  src={v.src}
+                  poster={v.poster}
+                  label={`Video: ${v.title}`}
+                />
+              </div>
+              <div>
+                <p className="text-[13px] font-bold uppercase tracking-[0.12em] text-terra">
+                  {v.duration}
+                </p>
+                <h2 className="mt-2 text-xl font-bold text-terra-dark">
+                  {v.title}
+                </h2>
+                <p className="mt-2 text-[15px] leading-relaxed text-muted">
+                  {v.description}
+                </p>
+                <p className="mt-4 text-sm">
+                  <Link
+                    href={v.ctaHref}
+                    className="font-semibold text-terra-dark underline underline-offset-2"
+                  >
+                    {v.ctaLabel} →
+                  </Link>
+                </p>
+              </div>
+            </div>
+          </article>
+        ))}
       </div>
-      <p className="mt-8 leading-relaxed text-ink/90">
-        Until then, the written guides are all here: start with the{" "}
+      <p className="mt-8 text-sm">
+        <a
+          href="https://www.youtube.com/@CaamoLabs"
+          target="_blank"
+          rel="noreferrer"
+          className="font-semibold text-terra-dark underline underline-offset-2"
+        >
+          Watch the Caamo Labs channel on YouTube
+        </a>
+      </p>
+      <p className="mt-6 leading-relaxed text-ink/90">
+        The written guides are all here too: start with the{" "}
         <Link href="/blog" className="font-semibold text-terra-dark underline underline-offset-2">
           articles and helpful guides
         </Link>
         , or tell Geddit what&apos;s happening and get a plan.
+      </p>
+      <p className="mt-6 text-sm text-muted">
+        General information only, not legal advice.
       </p>
     </div>
   );
