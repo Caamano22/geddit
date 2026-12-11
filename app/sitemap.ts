@@ -4,7 +4,7 @@ import { POSTS } from "@/lib/posts";
 const SITE_URL = "https://geddit.ca";
 
 // Fixed last-modified date so the sitemap prerenders statically.
-const LAST_MODIFIED = "2026-12-09";
+const LAST_MODIFIED = "2026-12-10";
 
 const ROUTES = [
   "",
@@ -17,6 +17,9 @@ const ROUTES = [
   "/buying-a-used-vehicle",
   "/signing-an-agreement",
   "/moving-out",
+  "/contractor-deposit-disappeared",
+  "/icbc-says-im-at-fault",
+  "/dealer-undisclosed-accident-bc",
   "/blog",
   "/videos",
   "/about-geddit",

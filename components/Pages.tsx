@@ -51,6 +51,30 @@ export function CategoryPage({ category }: { category: Category }) {
         </ul>
       </section>
 
+      {category.problems && category.problems.length > 0 && (
+        <section className="mt-6">
+          <h2 className="font-display text-2xl font-bold text-terra-dark">
+            Specific problems, step by step
+          </h2>
+          <div className="mt-4 space-y-4">
+            {category.problems.map((problem) => (
+              <Link
+                key={problem.href}
+                href={problem.href}
+                className="block rounded-2xl border border-line bg-card p-6 hover:border-terra"
+              >
+                <span className="font-display text-lg font-bold text-terra-dark">
+                  {problem.label}
+                </span>
+                <span className="mt-2 block leading-relaxed text-ink/90">
+                  {problem.blurb}
+                </span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
       <div className="mt-8 flex flex-wrap items-center gap-4">
         <StartButton />
         <Link

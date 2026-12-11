@@ -9,6 +9,7 @@ export type Category = {
   issues: string[];
   gatherHeading: string;
   gather: string[];
+  problems?: { href: string; label: string; blurb: string }[];
 };
 
 export const CATEGORIES: Category[] = [
@@ -34,6 +35,13 @@ export const CATEGORIES: Category[] = [
       "Email and text correspondence",
       "Building permits and inspections",
     ],
+    problems: [
+      {
+        href: "/contractor-deposit-disappeared",
+        label: "Contractor took your deposit and disappeared?",
+        blurb: "The BC steps in order: freeze the record, one written demand, card dispute, Consumer Protection BC, and where a money claim goes.",
+      },
+    ],
   },
   {
     slug: "auto",
@@ -58,6 +66,18 @@ export const CATEGORIES: Category[] = [
       "Detailed photos",
       "All correspondence",
       "A clear timeline of the automotive events",
+    ],
+    problems: [
+      {
+        href: "/icbc-says-im-at-fault",
+        label: "ICBC says you're at fault, but you're not?",
+        blurb: "How a responsibility assessment is reviewed in BC, the evidence that matters, and the deadline to calendar.",
+      },
+      {
+        href: "/dealer-undisclosed-accident-bc",
+        label: "Dealer didn't tell you the car had been in an accident?",
+        blurb: "BC dealer disclosure duties, the documents to compare, a dealer letter, and the Vehicle Sales Authority complaint route.",
+      },
     ],
   },
   {
