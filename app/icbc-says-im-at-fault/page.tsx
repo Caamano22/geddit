@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { StartButton } from "@/components/Pages";
+import { VideoPlayer } from "@/components/VideoPlayer";
 
 export const metadata: Metadata = {
   title: "ICBC Says I'm at Fault but I'm Not in BC | Geddit",
@@ -55,6 +56,32 @@ export default function Page() {
         safer count, and the CRT says both deadlines are set by law and it
         cannot extend them or make exceptions.
       </p>
+
+      <div className="mt-8 rounded-2xl border border-line bg-card p-5 sm:p-6">
+        <h2 className="font-display text-2xl font-bold tracking-tight text-terra-dark">
+          Watch: ICBC says you share the blame
+        </h2>
+        <div className="mx-auto mt-5 w-full max-w-[300px]">
+          <VideoPlayer
+            src="/videos/icbc-says-im-at-fault.mp4"
+            poster="/videos/icbc-says-im-at-fault-poster.jpg"
+            label="Video: ICBC says I'm at fault, but I'm not"
+          />
+        </div>
+        <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+          Gather the evidence, then mind both 90-day clocks — counted from
+          the dates printed on the CL281 and CL722 letters, not the day they
+          arrived.
+        </p>
+        <p className="mt-2 text-sm">
+          <Link
+            href="/videos"
+            className="font-semibold text-terra-dark underline underline-offset-2"
+          >
+            See all videos →
+          </Link>
+        </p>
+      </div>
 
       <section className="mt-8">
         <h2 className="font-display text-2xl font-bold text-terra-dark">

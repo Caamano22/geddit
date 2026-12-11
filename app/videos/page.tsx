@@ -10,6 +10,17 @@ export const metadata: Metadata = {
 
 const VIDEOS = [
   {
+    slug: "icbc-says-im-at-fault",
+    title: "ICBC says you share the blame",
+    description:
+      "ICBC says you share the blame for a crash, but you do not agree. You have two clocks, not just an opinion. First, gather the evidence — dashcam video, witness details, photos and a simple diagram. ICBC must receive your written request for a detailed assessment within 90 days after the date of the CL281. If you still disagree, a Civil Resolution Tribunal claim must be made no more than 90 days after the date of the CL722. Count from the letter dates, not the day they arrived.",
+    duration: "0:40",
+    src: "/videos/icbc-says-im-at-fault.mp4",
+    poster: "/videos/icbc-says-im-at-fault-poster.jpg",
+    ctaHref: "/icbc-says-im-at-fault",
+    ctaLabel: "Read the ICBC fault guide",
+  },
+  {
     slug: "contractor-deposit-disappeared",
     title: "Your contractor took the deposit and disappeared",
     description:
