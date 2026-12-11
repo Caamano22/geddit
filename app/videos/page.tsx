@@ -10,6 +10,17 @@ export const metadata: Metadata = {
 
 const VIDEOS = [
   {
+    slug: "final-paycheque-not-arrived-bc",
+    title: "Your final pay still hasn't arrived",
+    description:
+      "You were fired in BC, and your final pay still hasn't arrived. Next payday is not the rule. If your employer ended the job, wages owing are due within 48 hours. If you quit, within 6 days. Final pay can include overtime, holiday pay, and unpaid vacation pay. Ask in writing, with your dates and numbers. Still not fixed? Former employees generally have six months to complain.",
+    duration: "0:40",
+    src: "/videos/final-paycheque-not-arrived-bc.mp4",
+    poster: "/videos/final-paycheque-not-arrived-bc-poster.jpg",
+    ctaHref: "/final-paycheque-not-arrived-bc",
+    ctaLabel: "Read the final pay guide",
+  },
+  {
     slug: "dealer-undisclosed-accident-bc",
     title: "The dealer hid the car's accident history",
     description:

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { StartButton } from "@/components/Pages";
+import { VideoPlayer } from "@/components/VideoPlayer";
 
 export const metadata: Metadata = {
   title: "Fired in BC and Final Paycheque Hasn't Arrived | Geddit",
@@ -32,6 +33,31 @@ export default function Page() {
         is late or short, ask in writing first, with your dates and numbers,
         then use the Employment Standards Branch complaint process if needed.
       </p>
+
+      <div className="mt-8 rounded-2xl border border-line bg-card p-5 sm:p-6">
+        <h2 className="font-display text-2xl font-bold tracking-tight text-terra-dark">
+          Watch: Your final pay still hasn&apos;t arrived
+        </h2>
+        <div className="mx-auto mt-5 w-full max-w-[300px]">
+          <VideoPlayer
+            src="/videos/final-paycheque-not-arrived-bc.mp4"
+            poster="/videos/final-paycheque-not-arrived-bc-poster.jpg"
+            label="Video: Fired in BC and your final pay still hasn't arrived"
+          />
+        </div>
+        <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+          Next payday is not the rule. If your employer ended the job, wages
+          owing are due within 48 hours. If you quit, within 6 days.
+        </p>
+        <p className="mt-2 text-sm">
+          <Link
+            href="/videos"
+            className="font-semibold text-terra-dark underline underline-offset-2"
+          >
+            See all videos →
+          </Link>
+        </p>
+      </div>
 
       <section className="mt-8">
         <h2 className="font-display text-2xl font-bold text-terra-dark">1. Pin down who ended it, and when</h2>
