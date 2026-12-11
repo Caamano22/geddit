@@ -41,6 +41,11 @@ export const CATEGORIES: Category[] = [
         label: "Contractor took your deposit and disappeared?",
         blurb: "The BC steps in order: freeze the record, one written demand, card dispute, Consumer Protection BC, and where a money claim goes.",
       },
+      {
+        href: "/furnace-contract-at-my-door-bc",
+        label: "Signed a furnace contract at your door?",
+        blurb: "BC's August 2026 direct-sales ban, the narrow exceptions, 10-day cancellation, and seller-arranged financing.",
+      },
     ],
   },
   {
@@ -103,6 +108,13 @@ export const CATEGORIES: Category[] = [
       "Relevant store rules and service terms",
       "Copies of all help desk correspondence",
     ],
+    problems: [
+      {
+        href: "/subscription-renewed-without-warning-bc",
+        label: "Subscription renewed without warning?",
+        blurb: "BC's August 2026 auto-renewal rules, 60-day terms, cancellation notice, and pro-rated refunds.",
+      },
+    ],
   },
   {
     slug: "work",
@@ -127,6 +139,13 @@ export const CATEGORIES: Category[] = [
       "Work schedules",
       "Workplace policy manuals",
       "Copies of relevant communication",
+    ],
+    problems: [
+      {
+        href: "/final-paycheque-not-arrived-bc",
+        label: "Fired and your final paycheque hasn't arrived?",
+        blurb: "BC's 48-hour final pay rule, what counts as final wages, deductions, and the Employment Standards complaint.",
+      },
     ],
   },
   {
