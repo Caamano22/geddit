@@ -11,6 +11,17 @@ export const metadata: Metadata = {
 
 const VIDEOS = [
   {
+    slug: "subscription-renewed-without-warning-bc",
+    title: "Your subscription renewed without warning",
+    description:
+      "BC changed the auto-renewal rules on August 1, 2026, and the date of your contract decides a lot. A renewal term of 60 days or less needs no 30-to-60-day advance warning, but the contract must let you cancel the renewal at any time without charge or other penalty. A term over 60 days needs notice 30 to 60 days before the renewal date, and cancelling after a longer renewal generally means a pro-rated refund for the unused part, not a guaranteed full refund. Cancel in a way you can prove later.",
+    duration: "0:40",
+    src: "/videos/subscription-renewed-without-warning-bc.mp4",
+    poster: "/videos/subscription-renewed-without-warning-bc-poster.jpg",
+    ctaHref: "/subscription-renewed-without-warning-bc",
+    ctaLabel: "Read the subscription renewal guide",
+  },
+  {
     slug: "final-paycheque-not-arrived-bc",
     title: "Your final pay still hasn't arrived",
     description:

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { StartButton } from "@/components/Pages";
+import { VideoPlayer } from "@/components/VideoPlayer";
 
 export const metadata: Metadata = {
   title: "Subscription Auto-Renewed Without Warning in BC | Geddit",
@@ -32,6 +33,32 @@ export default function Page() {
         cancel every subscription in its initial fixed term, and penalty-free
         cancellation is not always a refund.
       </p>
+
+      <div className="mt-8 rounded-2xl border border-line bg-card p-5 sm:p-6">
+        <h2 className="font-display text-2xl font-bold tracking-tight text-terra-dark">
+          Watch: Your subscription renewed without warning
+        </h2>
+        <div className="mx-auto mt-5 w-full max-w-[300px]">
+          <VideoPlayer
+            src="/videos/subscription-renewed-without-warning-bc.mp4"
+            poster="/videos/subscription-renewed-without-warning-bc-poster.jpg"
+            label="Video: Your subscription renewed without warning in BC"
+          />
+        </div>
+        <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+          BC changed the auto-renewal rules on August 1, 2026, and the date
+          of your contract decides a lot. A renewal term over 60 days needs
+          notice 30 to 60 days before the renewal date.
+        </p>
+        <p className="mt-2 text-sm">
+          <Link
+            href="/videos"
+            className="font-semibold text-terra-dark underline underline-offset-2"
+          >
+            See all videos →
+          </Link>
+        </p>
+      </div>
 
       <section className="mt-8">
         <h2 className="font-display text-2xl font-bold text-terra-dark">1. Check whether these rules cover you</h2>
