@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { StartButton } from "@/components/Pages";
+import { VideoPlayer } from "@/components/VideoPlayer";
 
 export const metadata: Metadata = {
   title: "Door-to-Door Furnace Contract in BC: Is It Binding? | Geddit",
@@ -31,6 +32,32 @@ export default function Page() {
         meeting came about matter, and &ldquo;not binding&rdquo; is not an
         automatic promise of a refund in 15 days, free equipment or free removal.
       </p>
+
+      <div className="mt-8 rounded-2xl border border-line bg-card p-5 sm:p-6">
+        <h2 className="font-display text-2xl font-bold tracking-tight text-terra-dark">
+          Watch: You signed a furnace contract at your door
+        </h2>
+        <div className="mx-auto mt-5 w-full max-w-[300px]">
+          <VideoPlayer
+            src="/videos/furnace-contract-at-my-door-bc.mp4"
+            poster="/videos/furnace-contract-at-my-door-bc-poster.jpg"
+            label="Video: You signed a furnace contract at your door in BC"
+          />
+        </div>
+        <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+          Since August 1, 2026, most door-to-door furnace sales are banned
+          in BC, and a banned contract is not binding on you. But the date
+          matters, because the ban is not retroactive.
+        </p>
+        <p className="mt-2 text-sm">
+          <Link
+            href="/videos"
+            className="font-semibold text-terra-dark underline underline-offset-2"
+          >
+            See all videos →
+          </Link>
+        </p>
+      </div>
 
       <section className="mt-8">
         <h2 className="font-display text-2xl font-bold text-terra-dark">1. Check the date and where it was signed</h2>

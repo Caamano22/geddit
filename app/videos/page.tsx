@@ -11,6 +11,17 @@ export const metadata: Metadata = {
 
 const VIDEOS = [
   {
+    slug: "furnace-contract-at-my-door-bc",
+    title: "You signed a furnace contract at your door",
+    description:
+      "Signed for a furnace at your door in BC? Since August 1, 2026, most door-to-door furnace sales are banned, and a banned contract is not binding on you. But the date matters, because the ban is not retroactive, and narrow exceptions can apply. Other direct sales can generally be cancelled within 10 days after you receive your copy. Write down how contact started, and act in writing. Not binding does not guarantee a refund or free removal.",
+    duration: "0:40",
+    src: "/videos/furnace-contract-at-my-door-bc.mp4",
+    poster: "/videos/furnace-contract-at-my-door-bc-poster.jpg",
+    ctaHref: "/furnace-contract-at-my-door-bc",
+    ctaLabel: "Read the furnace contract guide",
+  },
+  {
     slug: "subscription-renewed-without-warning-bc",
     title: "Your subscription renewed without warning",
     description:
