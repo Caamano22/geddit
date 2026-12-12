@@ -3,9 +3,10 @@ import Link from "next/link";
 import { StartButton } from "@/components/Pages";
 
 export const metadata: Metadata = {
-  title: "Subscription Renewed Without Warning in BC | Geddit",
+  title: "Subscription Auto-Renewed Without Warning in BC | Geddit",
   description:
     "BC's August 1, 2026 automatic-renewal rules: which contracts they cover, 60-day terms, 30-to-60-day notice for longer renewals, cancellation and pro-rated refunds.",
+  alternates: { canonical: "/subscription-renewed-without-warning-bc" },
 };
 
 // Facts checked December 11, 2026 against official sources only:

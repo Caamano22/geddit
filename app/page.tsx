@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "Geddit | Practical Help for Everyday Problems in BC",
   description:
     "Got a problem? Get a plan. Geddit offers practical problem-solving guides for everyday problems in BC. Get started for free, or choose a personalized action plan for just $15 CAD.",
+  alternates: { canonical: "/" },
 };
 
 const CATEGORIES = [
@@ -34,6 +35,49 @@ const CATEGORIES = [
     href: "/renting",
     name: "Renting",
     blurb: "Moving, repairs, deposits and landlord/tenant problems.",
+  },
+];
+
+const PROBLEMS = [
+  {
+    href: "/contractor-deposit-disappeared",
+    name: "Contractor took your deposit and disappeared?",
+    text: "Freeze the record, one written demand, card dispute, and where a money claim goes in BC.",
+  },
+  {
+    href: "/icbc-says-im-at-fault",
+    name: "ICBC says you're at fault, but you're not?",
+    text: "How to dispute a responsibility assessment, and the two 90-day deadlines to calendar.",
+  },
+  {
+    href: "/dealer-undisclosed-accident-bc",
+    name: "Dealer didn't disclose the car's accident damage?",
+    text: "BC's $2,000 disclosure rule, the documents to compare, and the Vehicle Sales Authority route.",
+  },
+  {
+    href: "/final-paycheque-not-arrived-bc",
+    name: "Fired and your final paycheque hasn't arrived?",
+    text: "In BC, wages owing are generally due within 48 hours when the employer ends the job.",
+  },
+  {
+    href: "/subscription-renewed-without-warning-bc",
+    name: "Subscription auto-renewed without warning?",
+    text: "BC's August 2026 auto-renewal rules, 60-day terms, cancellation and pro-rated refunds.",
+  },
+  {
+    href: "/furnace-contract-at-my-door-bc",
+    name: "Signed a furnace contract at your door?",
+    text: "BC's August 2026 direct-sales ban, the narrow exceptions, and 10-day cancellation.",
+  },
+  {
+    href: "/post/getting-security-deposit-back-bc",
+    name: "Waiting on your security deposit?",
+    text: "How long a BC landlord has to return it, and the forwarding address that starts the 15-day clock.",
+  },
+  {
+    href: "/post/renting-a-room-bc-rights-before-moving-in",
+    name: "Renting a room or signing a roommate agreement?",
+    text: "When BC tenancy law applies, how deposits and notice work, and what to put in writing.",
   },
 ];
 
@@ -154,6 +198,38 @@ export default function Home() {
             </Link>
           ))}
         </div>
+      </section>
+
+      <section className="mt-12">
+        <h2 className="font-display text-2xl font-bold text-terra-dark">
+          Specific problems, step by step
+        </h2>
+        <p className="mt-3 leading-relaxed text-ink/90">
+          Plain-language BC guides for the situations people actually search
+          for, with the deadlines, documents and next steps in order.
+        </p>
+        <div className="mt-5 grid gap-4 sm:grid-cols-2">
+          {PROBLEMS.map((p) => (
+            <Link
+              key={p.href}
+              href={p.href}
+              className="rounded-2xl border border-line bg-card p-5 hover:border-terra"
+            >
+              <h3 className="font-display text-lg font-bold text-terra-dark">
+                {p.name}
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted">{p.text}</p>
+            </Link>
+          ))}
+        </div>
+        <p className="mt-4">
+          <Link
+            href="/blog"
+            className="font-semibold text-terra-dark underline underline-offset-2"
+          >
+            All articles and guides
+          </Link>
+        </p>
       </section>
 
       <section className="mt-12">

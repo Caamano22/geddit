@@ -4,9 +4,10 @@ import { StartButton } from "@/components/Pages";
 import { VideoPlayer } from "@/components/VideoPlayer";
 
 export const metadata: Metadata = {
-  title: "Dealer Didn't Tell Me the Car Had Been in an Accident in BC | Geddit",
+  title: "BC Dealer Didn't Disclose Accident Damage? Your Options | Geddit",
   description:
     "Found accident damage after buying a used car from a BC dealer? Check the $2,000 disclosure, history report and inspection, then write to the dealer, complain to the VSA, and see where a money claim goes.",
+  alternates: { canonical: "/dealer-undisclosed-accident-bc" },
 };
 
 // Facts checked December 11, 2026 against the official sources linked on

@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "Articles & Helpful Guides | Geddit",
   description:
     "Geddit articles and helpful guides: practical, plain-language help for everyday problems in BC.",
+  alternates: { canonical: "/blog" },
 };
 
 export default function BlogIndex() {

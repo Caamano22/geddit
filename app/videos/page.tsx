@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "Geddit Videos — Situation Shorts | Geddit",
   description:
     "Short Geddit videos that walk through everyday problems in BC — what to check, what to gather, and what to do next.",
+  alternates: { canonical: "/videos" },
 };
 
 const VIDEOS = [

@@ -1,6 +1,7 @@
 export type Category = {
   slug: string;
   title: string;
+  description: string;
   heading: string;
   kicker?: string;
   tagline?: string;
@@ -16,6 +17,8 @@ export const CATEGORIES: Category[] = [
   {
     slug: "home-property",
     title: "Home & Property Help | Practical Action Plans | Geddit",
+    description:
+      "Contractor disputes, renovations, repairs and home warranty problems in BC: what to gather, the step-by-step problem guides, and a free questionnaire to start.",
     heading: "Home & Property",
     intro:
       "Whether you're dealing with a difficult renovation, a contractor dispute, or a home warranty claim, Geddit helps you organize your facts and decide what to do next.",
@@ -46,11 +49,28 @@ export const CATEGORIES: Category[] = [
         label: "Signed a furnace contract at your door?",
         blurb: "BC's August 2026 direct-sales ban, the narrow exceptions, 10-day cancellation, and seller-arranged financing.",
       },
+      {
+        href: "/post/contractor-walked-off-the-job-bc",
+        label: "Contractor walked off the job in BC?",
+        blurb: "Protect the 10% holdback, watch the 45-day lien and 55-day holdback clocks, and document everything before you pay anyone else.",
+      },
+      {
+        href: "/post/hiring-contractor-bc-questions-before-paying-deposit",
+        label: "Hiring a contractor in BC? 10 questions to ask",
+        blurb: "Check insurance, references, permits, deposits and contracts before paying.",
+      },
+      {
+        href: "/hiring-a-contractor",
+        label: "Free checklist: hiring a contractor",
+        blurb: "What to check, ask and document before the work begins.",
+      },
     ],
   },
   {
     slug: "auto",
     title: "Car Problems and Solutions | Action Plans | Geddit",
+    description:
+      "Car problems in BC: ICBC fault disputes, dealers who did not disclose accident damage, used-car purchases, repairs and warranties, with step-by-step guides.",
     heading: "Auto",
     intro:
       "Geddit provides practical help with car problems and solutions, whether you're dealing with a difficult vehicle purchase, unexpected repair costs, mechanical issues, or a warranty dispute. We help you organize the information, understand your options, and decide what to do next.",
@@ -83,11 +103,28 @@ export const CATEGORIES: Category[] = [
         label: "Dealer didn't tell you the car had been in an accident?",
         blurb: "BC dealer disclosure duties, the documents to compare, a dealer letter, and the Vehicle Sales Authority complaint route.",
       },
+      {
+        href: "/post/buying-used-car-private-seller-bc",
+        label: "Buying a used car from a private seller in BC",
+        blurb: "Tax, liens, inspections and the ownership transfer, in the order that protects you.",
+      },
+      {
+        href: "/post/buying-used-car-bc-7-checks-before-you-pay",
+        label: "Buying a used car in BC: 7 checks before you pay",
+        blurb: "Check the seller, liens, inspection, taxes and transfer paperwork before money changes hands.",
+      },
+      {
+        href: "/buying-a-used-vehicle",
+        label: "Free checklist: buying a used vehicle",
+        blurb: "Know what to inspect, verify and ask before you buy.",
+      },
     ],
   },
   {
     slug: "consumer",
     title: "Consumer Problems | Practical Action Plans | Geddit",
+    description:
+      "Consumer problems in BC: refunds, faulty goods, hidden fees and subscriptions that auto-renewed without warning. What proof to gather and what to do next.",
     heading: "Consumer",
     kicker: "Consumer Rights",
     intro:
@@ -114,11 +151,23 @@ export const CATEGORIES: Category[] = [
         label: "Subscription renewed without warning?",
         blurb: "BC's August 2026 auto-renewal rules, 60-day terms, cancellation notice, and pro-rated refunds.",
       },
+      {
+        href: "/furnace-contract-at-my-door-bc",
+        label: "Signed a furnace contract at your door?",
+        blurb: "BC's August 2026 direct-sales ban, the narrow exceptions, and 10-day cancellation.",
+      },
+      {
+        href: "/signing-an-agreement",
+        label: "Free checklist: signing an agreement",
+        blurb: "The terms to review and questions to ask before committing.",
+      },
     ],
   },
   {
     slug: "work",
     title: "Workplace Problems | Practical Action Plans | Geddit",
+    description:
+      "Work problems in BC: unpaid wages and overtime, final pay after dismissal, and workplace documentation. The deadlines that matter and what to gather.",
     heading: "Work",
     kicker: "Work & Employment",
     tagline: "Navigate your professional rights with clarity.",
@@ -146,11 +195,18 @@ export const CATEGORIES: Category[] = [
         label: "Fired and your final paycheque hasn't arrived?",
         blurb: "BC's 48-hour final pay rule, what counts as final wages, deductions, and the Employment Standards complaint.",
       },
+      {
+        href: "/post/owed-wages-overtime-bc-employment-standards",
+        label: "Owed wages or overtime in BC?",
+        blurb: "How Employment Standards complaints work, and the two clocks that catch people out.",
+      },
     ],
   },
   {
     slug: "renting",
     title: "Renting Problems | Practical Action Plans | Geddit",
+    description:
+      "Renting problems in BC: security deposits, roommate agreements, landlord-use eviction notices, repairs and move-out records, with plain-language guides.",
     heading: "Renting",
     kicker: "Renting Affairs",
     intro:
@@ -171,6 +227,28 @@ export const CATEGORIES: Category[] = [
       "Written notices and messages",
       "Timeline of events",
     ],
+    problems: [
+      {
+        href: "/post/getting-security-deposit-back-bc",
+        label: "How long does a landlord have to return a security deposit in BC?",
+        blurb: "The 15-day rule, the forwarding address that starts the clock, inspections, and when double-deposit compensation may apply.",
+      },
+      {
+        href: "/post/renting-a-room-bc-rights-before-moving-in",
+        label: "Roommate agreement BC: renting a room and your rights",
+        blurb: "When BC tenancy law applies, how deposits and notice work, and what to put in writing before moving in.",
+      },
+      {
+        href: "/post/landlord-use-eviction-bc-notice-checks",
+        label: "Eviction for landlord's use in BC?",
+        blurb: "What to check on your notice, dispute deadlines, and compensation.",
+      },
+      {
+        href: "/moving-out",
+        label: "Free checklist: moving out",
+        blurb: "Document the condition and organize your records before handing over the keys.",
+      },
+    ],
   },
 ];
 
@@ -183,6 +261,7 @@ export type PreventionSection = {
 export type Prevention = {
   slug: string;
   title: string;
+  description: string;
   heading: string;
   sections: PreventionSection[];
 };
@@ -191,6 +270,8 @@ export const PREVENTION: Prevention[] = [
   {
     slug: "hiring-a-contractor",
     title: "Hiring a Contractor in BC | Free Checklist | Geddit",
+    description:
+      "Free BC checklist for hiring a contractor: what to check, ask and document about insurance, references, permits, deposits and the contract before work begins.",
     heading: "Hiring a Contractor",
     sections: [
       {
@@ -216,6 +297,8 @@ export const PREVENTION: Prevention[] = [
   {
     slug: "buying-a-used-vehicle",
     title: "Used Car Buying Checklist BC | Free Guide | Geddit",
+    description:
+      "Free used-car buying checklist for BC: inspection, test drive, condition and function checks, and finalizing the deal before you pay.",
     heading: "Buying a Used Vehicle",
     sections: [
       {
@@ -265,6 +348,8 @@ export const PREVENTION: Prevention[] = [
   {
     slug: "signing-an-agreement",
     title: "Signing an Agreement in BC | Free Checklist | Geddit",
+    description:
+      "Free BC checklist to use before signing an agreement: the terms to review, questions to ask and records to keep before you commit.",
     heading: "Signing an Agreement",
     sections: [
       {
@@ -289,6 +374,8 @@ export const PREVENTION: Prevention[] = [
   {
     slug: "moving-out",
     title: "Moving Out Checklist BC | Free Tenant Guide | Geddit",
+    description:
+      "Free BC moving-out checklist to protect your security deposit: document the condition, organize your records and prepare before handing over the keys.",
     heading: "Moving Out",
     sections: [
       {

@@ -82,11 +82,12 @@ export const POSTS: Post[] = [
 
   {
     slug: "buying-used-car-private-seller-bc",
-    title: "Buying a Used Car From a Private Seller in BC | Geddit",
+    title: "Buying a Used Car From a Private Seller in BC: Tax & Liens | Geddit",
     description:
-      "Buying a used car from a private seller in BC? Learn about taxes, liens, vehicle inspections, ownership transfers and how to protect yourself.",
+      "No general cooling-off period, PST on the higher of price or wholesale value for most cars, and a lien search before you pay. Private used-car sales in BC, step by step.",
     published: "November 30, 2026",
     blocks: [
+      p("The short answer: BC has no general cooling-off period for a vehicle purchase, so do the checks before you pay. Search for liens using the VIN, budget for PST (for most private passenger-vehicle sales below $125,000 it is 12% of the higher of the purchase price and Canadian Black Book average wholesale value), and remember the buyer must register the vehicle with ICBC within 10 days of purchase."),
       p("The car looks right. The price is within reach, the seller seems straightforward, and another buyer is apparently coming that afternoon. It is tempting to send a deposit now and deal with the paperwork later."),
       p("In a private sale, that order creates risk. A good test drive does not tell you whether a lender still has a claim over the vehicle, and the agreed price may not be the amount used to calculate the tax."),
       p("This article follows Geddit's existing used-car guide, which covers inspection checks. Here, the focus is on the transaction itself: what you can change your mind about, what to budget for, and what to finish before taking the keys."),
@@ -143,11 +144,12 @@ export const POSTS: Post[] = [
   },
   {
     slug: "getting-security-deposit-back-bc",
-    title: "Getting Your Security Deposit Back in BC | Geddit",
+    title: "How Long to Return a Security Deposit in BC? 15 Days | Geddit",
     description:
-      "Learn BC's 15-day deposit-return rule, forwarding-address requirements, inspection steps and when double-deposit compensation may apply.",
+      "In BC a landlord generally has 15 days to return your security deposit, agree deductions in writing, or apply to the RTB. What starts the clock, and what if they miss it.",
     published: "November 24, 2026",
     blocks: [
+      p("The short answer: in BC, a landlord generally has 15 days to deal with your security deposit, counted from the later of the tenancy ending and the landlord receiving your forwarding address in writing. Within those 15 days the landlord must return the deposit with any interest payable, get your written agreement to any deductions and return the balance, or apply to the Residential Tenancy Branch to claim against it. It is not simply 15 days after you move out, and the details below explain what starts the clock and what happens if the deadline is missed."),
       p("You have handed back the keys, cleaned the apartment and paid for the move. Now you are checking your bank account for the security deposit you were counting on to help with the next place."),
       p("When the money does not arrive, it is easy for the conversation to become an argument about cleaning, damage or what someone promised at the inspection. In BC, there is another question to ask first: has the legal deadline for dealing with the deposit started, and has it passed?"),
       p("The Residential Tenancy Act (RTA) gives both sides specific responsibilities. Understanding how those responsibilities fit together can turn an uncertain wait into a clearer next step."),
@@ -331,11 +333,12 @@ export const POSTS: Post[] = [
   },
   {
     slug: "renting-a-room-bc-rights-before-moving-in",
-    title: "Renting a Room in BC: Rights & Roommate Checklist | Geddit",
+    title: "Roommate Agreement BC: Renting a Room & Your Rights | Geddit",
     description:
-      "Renting a room in BC? Learn when tenancy law applies, how deposits and notice work, and what to put in writing. Get a free Roommate Checklist.",
+      "A roommate agreement in BC should be in writing, but the label does not decide whether tenancy law applies. Deposits, notice, and what to record before moving in.",
     published: "November 9, 2026",
     blocks: [
+      p("The short answer: put a roommate agreement in writing before you pay anything, recording the room and shared areas, rent and due date, who holds the deposit, utilities, guests, cleaning and how notice works. But do not assume the label \u201croommate agreement\u201d overrides the law. Whether BC's Residential Tenancy Act covers you depends on who your agreement is with and whether you share a kitchen or bathroom with the owner, and that answer changes the deposit and notice rules."),
       p("Renting a room can make housing more affordable. Before you pay, find out who your agreement is with and whether BC's Residential Tenancy Act (RTA) covers the arrangement. The word “roommate” in an advertisement does not decide your legal status."),
       p("This guide is general information, not legal advice. The examples are simplified. If your status is disputed or you receive a notice, get advice promptly; deadlines may be short."),
       h2("1. Start with these three questions"),

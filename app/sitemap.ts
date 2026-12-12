@@ -1,10 +1,10 @@
 import type { MetadataRoute } from "next";
 import { POSTS } from "@/lib/posts";
 
-const SITE_URL = "https://geddit.ca";
+const SITE_URL = "https://www.geddit.ca";
 
 // Fixed last-modified date so the sitemap prerenders statically.
-const LAST_MODIFIED = "2026-12-10";
+const LAST_MODIFIED = "2026-12-11";
 
 const ROUTES = [
   "",

@@ -3,9 +3,10 @@ import Link from "next/link";
 import { StartButton } from "@/components/Pages";
 
 export const metadata: Metadata = {
-  title: "Signed a Furnace Contract at My Door in BC | Geddit",
+  title: "Door-to-Door Furnace Contract in BC: Is It Binding? | Geddit",
   description:
     "BC banned most direct sales of furnaces and similar home equipment on August 1, 2026. The exceptions, 10-day cancellation, financing, deposits and complaint routes.",
+  alternates: { canonical: "/furnace-contract-at-my-door-bc" },
 };
 
 // Facts checked December 11, 2026 against official sources only:

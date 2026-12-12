@@ -4,9 +4,10 @@ import { StartButton } from "@/components/Pages";
 import { VideoPlayer } from "@/components/VideoPlayer";
 
 export const metadata: Metadata = {
-  title: "ICBC Says I'm at Fault but I'm Not in BC | Geddit",
+  title: "ICBC Says I'm at Fault? How to Dispute It in BC | Geddit",
   description:
     "Disagree with ICBC's fault assessment in BC? The two 90-day clocks, the CL281 and CL722 letters, what evidence to gather, and how a Civil Resolution Tribunal claim works.",
+  alternates: { canonical: "/icbc-says-im-at-fault" },
 };
 
 // Facts checked December 11, 2026 against official sources only:

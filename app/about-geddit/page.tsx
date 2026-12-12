@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Practical Problem Solving Help | About Geddit Canada",
   description:
     "Geddit provides practical problem solving help, making it easier to organize everyday challenges, understand your options, and decide what to do next.",
+  alternates: { canonical: "/about-geddit" },
 };
 
 export default function AboutPage() {

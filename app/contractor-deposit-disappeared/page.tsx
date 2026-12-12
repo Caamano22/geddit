@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "Contractor Took My Deposit and Disappeared in BC | Geddit",
   description:
     "Paid a deposit and the contractor vanished in BC? The steps in order: freeze the record, one written demand, card dispute, Consumer Protection BC, and where a money claim goes.",
+  alternates: { canonical: "/contractor-deposit-disappeared" },
 };
 
 // Facts checked Dec 10, 2026 against BC Laws, gov.bc.ca and Consumer
@@ -23,6 +24,13 @@ export default function Page() {
       </h1>
       <p className="mt-4 text-lg font-semibold">
         You paid, no work started, and now nobody answers.
+      </p>
+      <p className="mt-4 leading-relaxed text-ink/90">
+        The quick answer: do not send more money. Freeze the record, send
+        one written demand with a refund deadline, check whether a card
+        dispute applies, report it to Consumer Protection BC, and know
+        where a money claim goes if the deposit still does not come back.
+        The order matters, and this page walks through it.
       </p>
       <p className="mt-4 leading-relaxed text-ink/90">
         This is a different problem from a contractor walking off halfway

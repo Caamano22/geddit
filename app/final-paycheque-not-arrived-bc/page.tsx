@@ -4,9 +4,10 @@ import { StartButton } from "@/components/Pages";
 import { VideoPlayer } from "@/components/VideoPlayer";
 
 export const metadata: Metadata = {
-  title: "Fired in BC and Final Paycheque Hasn't Arrived | Geddit",
+  title: "Final Pay in BC: 48 Hours If Fired, 6 Days If You Quit | Geddit",
   description:
     "BC final pay deadlines: 48 hours when the employer ends the employment, 6 days when you quit. What counts as final wages, deductions, and the Employment Standards complaint.",
+  alternates: { canonical: "/final-paycheque-not-arrived-bc" },
 };
 
 // Facts checked December 11, 2026 against official sources only:

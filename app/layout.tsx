@@ -12,7 +12,7 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://geddit.ca"),
+  metadataBase: new URL("https://www.geddit.ca"),
 };
 
 export default function RootLayout({

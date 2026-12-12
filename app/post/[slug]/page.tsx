@@ -16,7 +16,11 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = POSTS.find((p) => p.slug === slug);
   if (!post) return {};
-  return { title: post.title, description: post.description };
+  return {
+    title: post.title,
+    description: post.description,
+    alternates: { canonical: `/post/${post.slug}` },
+  };
 }
 
 function RenderBlock({ block }: { block: Block }) {

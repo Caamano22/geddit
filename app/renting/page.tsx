@@ -4,7 +4,11 @@ import { CategoryPage } from "@/components/Pages";
 
 const category = CATEGORIES.find((c) => c.slug === "renting")!;
 
-export const metadata: Metadata = { title: category.title };
+export const metadata: Metadata = {
+  title: category.title,
+  description: category.description,
+  alternates: { canonical: `/${category.slug}` },
+};
 
 export default function Page() {
   return <CategoryPage category={category} />;
