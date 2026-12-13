@@ -381,7 +381,7 @@ export const POSTS: Post[] = [
     title: "Contractor Walked Off the Job in BC: Holdback, Liens and Next Steps",
     description:
       "Contractor gone mid-renovation in BC? Protect the 10% holdback, watch the 45-day lien and 55-day holdback clocks, and document everything before you pay anyone else.",
-    published: "December 14, 2026",
+    published: "December 13, 2026",
     blocks: [
       p("The half-finished kitchen is stressful enough. The expensive mistakes in the week after a contractor walks off are usually financial, not practical: paying the holdback out too early, paying a replacement without checking for liens, or letting a deadline pass while you are still hoping the original contractor comes back. British Columbia’s Builders Lien Act sets the framework. Here is how to use it, in order."),
       h2("First 48 hours: freeze the record, not just the job"),
@@ -426,7 +426,7 @@ export const POSTS: Post[] = [
     title: "Owed Wages or Overtime in BC: How Employment Standards Complaints Work",
     description:
       "Owed overtime or vacation pay in BC? Complaints to the Employment Standards Branch are free — but you have 6 months to file after leaving, and recovery covers 12 months. Do not wait.",
-    published: "December 21, 2026",
+    published: "December 13, 2026",
     blocks: [
       p("If your paycheque has never quite matched your hours, you are not alone — and in British Columbia you do not need a lawyer or a court filing to do something about it. The Employment Standards Branch enforces the minimum standards in the Employment Standards Act (ESA) for most provincially regulated employees, and filing a complaint is free. What catches people out is timing. There are two different clocks, and confusing them costs money."),
       h2("How BC overtime actually works"),

@@ -10,6 +10,14 @@ export const metadata: Metadata = {
 };
 
 export default function BlogIndex() {
+  const posts = POSTS.map((post, index) => ({ post, index }))
+    .sort(
+      (a, b) =>
+        Date.parse(b.post.published) - Date.parse(a.post.published) ||
+        a.index - b.index,
+    )
+    .map(({ post }) => post);
+
   return (
     <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6">
       <h1 className="font-display text-4xl font-bold tracking-tight text-terra-dark">
@@ -19,7 +27,7 @@ export default function BlogIndex() {
         All Posts
       </h2>
       <ul className="mt-5 space-y-4">
-        {POSTS.map((post) => (
+        {posts.map((post) => (
           <li
             key={post.slug}
             className="rounded-2xl border border-line bg-card p-6"
