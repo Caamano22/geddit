@@ -53,6 +53,21 @@ function RenderBlock({ block }: { block: Block }) {
           {block.text}
         </p>
       );
+    case "linkp":
+      return (
+        <p className="mt-4 leading-relaxed text-ink/90">
+          {block.before}
+          <a
+            href={block.href}
+            target="_blank"
+            rel="noreferrer"
+            className="font-semibold text-terra-dark underline underline-offset-2"
+          >
+            {block.label}
+          </a>
+          {block.after}
+        </p>
+      );
     default:
       return <p className="mt-4 leading-relaxed text-ink/90">{block.text}</p>;
   }

@@ -3,7 +3,8 @@ export type Block =
   | { t: "h2"; text: string }
   | { t: "ul"; items: string[] }
   | { t: "ol"; items: string[] }
-  | { t: "note"; text: string };
+  | { t: "note"; text: string }
+  | { t: "linkp"; before: string; label: string; href: string; after: string };
 
 export type Post = {
   slug: string;
@@ -19,6 +20,13 @@ const h2 = (text: string): Block => ({ t: "h2", text });
 const ul = (items: string[]): Block => ({ t: "ul", items });
 const ol = (items: string[]): Block => ({ t: "ol", items });
 const note = (text: string): Block => ({ t: "note", text });
+const linkp = (before: string, label: string, href: string, after: string): Block => ({
+  t: "linkp",
+  before,
+  label,
+  href,
+  after,
+});
 
 export const POSTS: Post[] = [
   {
@@ -181,6 +189,7 @@ export const POSTS: Post[] = [
       p("If the landlord did not offer the required opportunities, participate, complete the report or provide a copy, their right to claim against the deposit for damage is generally extinguished. They may still pursue a separate monetary claim, but that is different from keeping your deposit for the damage."),
       p("The responsibilities run both ways. If the landlord properly offered the required opportunities and you participated on neither occasion, your right to the return of the deposit can be extinguished. That is why attending the inspection is worth prioritizing even during a busy move."),
       p("Keep dated photographs and both signed reports. If a disagreement develops, those records let you describe the condition of the home clearly rather than relying on competing memories."),
+      linkp("For a plain-language summary of deposit limits, inspections and return rules in BC and Ontario, see ", "RentalRights' damage deposit guide", "https://www.rentalrights.ca/damage-deposit-rules", "."),
       h2("A manageable plan for moving day"),
       ol([
         "Attend the move-out inspection and get your copy of the report.",
@@ -354,6 +363,7 @@ export const POSTS: Post[] = [
       p("You rent a bedroom directly from an off-site owner. You and two other renters share a kitchen, with separate room agreements. The RTA may cover your agreement; sharing with other tenants is not the owner-sharing exclusion."),
       p("You move into a tenant's spare bedroom. That tenant continues living there and your agreement is only with them. This is generally an occupant/roommate arrangement, not an RTA sublet. A genuine sublet normally involves the original tenant giving up possession temporarily and returning later; landlord consent and other requirements matter."),
       p("You rent a room in the owner's home and share their kitchen. Section 4(c) generally excludes that accommodation from the RTA. Contract rights may still exist, but the RTA deposit and eviction procedures should not be assumed to apply."),
+      linkp("If the arrangement is a tenancy covered by the RTA, ", "RentalRights' rights checker", "https://www.rentalrights.ca/checker", " summarizes common BC tenancy situations and the deadlines that can apply."),
       h2("4. Put the money and household terms in writing"),
       p("For an RTA tenancy, the landlord must prepare a written agreement containing the required terms. Get a signed copy. For a roommate arrangement, a clear written agreement is still valuable even where the RTA does not apply."),
       p("Record everyone's name, the room and common areas, start date, rent, due date, deposit holder and amount, utilities and internet, guests, pets, cleaning, storage and any replacement-roommate process. Confirm the existing tenancy permits the arrangement. Do not assume the label “roommate agreement” overrides the law."),
