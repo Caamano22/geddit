@@ -3,18 +3,18 @@ import Link from "next/link";
 const SIBLINGS = [
   {
     name: "AskEmAll",
-    url: "https://askemall.com",
+    url: "https://www.askemall.com",
     blurb: "One question, several AI answers side by side.",
   },
   {
     name: "RentalRights",
-    url: "https://rentalrights.ca",
+    url: "https://www.rentalrights.ca",
     blurb:
       "Tenancy rights and tools for BC and Ontario renters and landlords.",
   },
   {
     name: "StrataRights",
-    url: "https://stratarights.ca",
+    url: "https://www.stratarights.ca",
     blurb: "Strata and condo tools for BC and Ontario owners and councils.",
   },
   {
