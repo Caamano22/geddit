@@ -1,7 +1,17 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  async redirects() {
+    return [
+      {
+        // Old slug Google still shows (the post was renamed during the
+        // Wix→Next.js migration) — send visitors to the current slug.
+        source: "/post/how-to-get-your-damage-deposit-back-in-bc",
+        destination: "/post/getting-security-deposit-back-bc",
+        permanent: true,
+      },
+    ];
+  },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
